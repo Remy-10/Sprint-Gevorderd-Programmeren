@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="269b0a5c-e72d-44c2-ad1f-800ff0eb9ce6" name="Changes" comment="project bijna klaar" />
+    <list default="true" id="269b0a5c-e72d-44c2-ad1f-800ff0eb9ce6" name="Changes" comment="project bijna klaar">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bloemen.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sprint1/rushhour_basic/src/main/java/be/ugent/rushhour/model/RushHourGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/sprint1/rushhour_basic/src/main/java/be/ugent/rushhour/model/RushHourGame.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,6 +37,65 @@
       </MavenGeneralSettings>
     </option>
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0090994811448823" />
+      <entry key="MS500" value="1.3953467261332002" />
+      <entry key="S2" value="2.25553919232137" />
+      <entry key="S5" value="3.2569506967788397" />
+      <entry key="S10" value="3.9409165269949034" />
+      <entry key="S30" value="4.636356736639739" />
+      <entry key="S60" value="5.6297170647388075" />
+      <entry key="M2" value="8.936552663341214" />
+      <entry key="M5" value="15.951932542927139" />
+      <entry key="M10" value="20.805049426827896" />
+      <entry key="M15" value="23.019117098584783" />
+      <entry key="M30" value="25.693152162297945" />
+      <entry key="H1" value="27.253525597515956" />
+      <entry key="H2" value="28.101402591173102" />
+      <entry key="H4" value="28.54407271324616" />
+      <entry key="D1" value="28.92306564936515" />
+      <entry key="W1" value="28.988985853296352" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.0286338920480652E-132" />
+      <entry key="S2" value="1.1934409056555059E-33" />
+      <entry key="S5" value="6.773178263815514E-14" />
+      <entry key="S10" value="2.6384953090764584E-7" />
+      <entry key="S30" value="0.009144557521020487" />
+      <entry key="S60" value="0.17970754978916528" />
+      <entry key="M2" value="0.9067953432448131" />
+      <entry key="M5" value="2.5005087931347836" />
+      <entry key="M10" value="3.530253580180304" />
+      <entry key="M15" value="3.963169081215569" />
+      <entry key="M30" value="4.450730936424237" />
+      <entry key="H1" value="4.717175843638484" />
+      <entry key="H2" value="4.85647771723602" />
+      <entry key="H4" value="4.92770324353458" />
+      <entry key="D1" value="4.987875454967198" />
+      <entry key="W1" value="4.9982660741791" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8061886018239245" />
+      <entry key="MS500" value="1.3082572167680142" />
+      <entry key="S2" value="2.0793205140082236" />
+      <entry key="S5" value="3.0088986454210125" />
+      <entry key="S10" value="3.7429926199240433" />
+      <entry key="S30" value="4.553794876253458" />
+      <entry key="S60" value="5.753574841446215" />
+      <entry key="M2" value="9.801343254107756" />
+      <entry key="M5" value="18.423671733574587" />
+      <entry key="M10" value="24.316871113357646" />
+      <entry key="M15" value="26.968803149813926" />
+      <entry key="M30" value="30.13643742318369" />
+      <entry key="H1" value="31.966777664720016" />
+      <entry key="H2" value="32.955864512461595" />
+      <entry key="H4" value="33.47075408043559" />
+      <entry key="D1" value="33.910768805429406" />
+      <entry key="W1" value="33.98722726410654" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
   &quot;fromUser&quot;: false
@@ -45,6 +108,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "Application.main_sprint3.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -53,69 +117,47 @@
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/remy/Documents/Code/Sprint-Gevorderd-Programmeren",
+    "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
-  <component name="RunManager">
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="Sprint-Gevorderd-Programmeren" />
+  <component name="RunManager" selected="Application.main_sprint3">
+    <configuration name="main_sprint1" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="be.ugent.rushhour.Main" />
+      <module name="rushhour" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/sprint1/rushhour_basic" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="Sprint-Gevorderd-Programmeren" />
-      <option name="filePath" />
-      <method v="2" />
+    <configuration name="main_sprint3" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="be.ugent.rushhour.Main" />
+      <module name="rushhour (1)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/sprint3" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
-    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
-      <module name="Sprint-Gevorderd-Programmeren" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Tox" factoryName="Tox">
-      <module name="Sprint-Gevorderd-Programmeren" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <method v="2" />
-    </configuration>
+    <list>
+      <item itemvalue="Application.main_sprint3" />
+      <item itemvalue="Application.main_sprint1" />
+    </list>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>
@@ -131,6 +173,21 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/sprint1/rushhour_basic/src/main/java/be/ugent/rushhour/model/Auto.java</url>
+          <line>59</line>
+          <properties class="be.ugent.rushhour.model.Auto" method="schuifOp">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

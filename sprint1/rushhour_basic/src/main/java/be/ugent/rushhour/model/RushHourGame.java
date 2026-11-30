@@ -4,6 +4,8 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
+import static java.lang.Math.abs;
+
 public class RushHourGame implements IRushHourGame {
     private Board bord;
     private Auto rodeAuto;
@@ -90,21 +92,11 @@ public class RushHourGame implements IRushHourGame {
         }
 
         // een auto rijdt enkel in zijn eigen richting, en maar 1 vakje per keer
-        int stap;
-        if (auto.isHorizontaal()) {
-            if (direction.y != 0) {
-                return false;
-            }
-            stap = direction.x;
-        } else {
-            if (direction.x != 0) {
-                return false;
-            }
-            stap = direction.y;
-        }
-        if (stap != 1 && stap != -1) {
+        if (abs(direction.x) + abs(direction.y) != 1
+                || (direction.y == 0) != auto.isHorizontaal()) {
             return false;
         }
+        int stap = direction.x + direction.y; // één van beide is 0
 
         // het vakje waar de auto naartoe schuift: net voorbij het laatste deel
         // (stap +1) of net voor het eerste deel (stap -1)
